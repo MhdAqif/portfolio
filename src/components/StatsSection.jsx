@@ -3,18 +3,9 @@ import { motion } from "framer-motion";
 
 /* ───────────────────────────────────────────── */
 
-const LEETCODE_USERNAME = "vpazar2799";
 const GITHUB_USERNAME = "Azarcodex";
 
 /* ─── Color Themes ─────────────────────────── */
-
-const LC_COLORS = [
-  "bg-slate-800/60",
-  "bg-orange-900/70",
-  "bg-orange-700/80",
-  "bg-orange-500/90",
-  "bg-orange-400",
-];
 
 const GH_COLORS = [
   "bg-slate-800/60",
@@ -185,43 +176,11 @@ function ContributionHeatmap({ calendarMap, colors }) {
 /* ─── Main Section ─────────────────────────── */
 
 const StatsSection = () => {
-  const [lcCalendar, setLcCalendar] = useState(null);
   const [ghCalendar, setGhCalendar] = useState(null);
-  const [lcLoading, setLcLoading] = useState(true);
   const [ghLoading, setGhLoading] = useState(true);
-  const [lcError, setLcError] = useState(false);
   const [ghError, setGhError] = useState(false);
 
   useEffect(() => {
-    /* LeetCode */
-    setLcLoading(true);
-    setLcError(false);
-    fetch(
-      `https://alfa-leetcode-api.onrender.com/${LEETCODE_USERNAME}/calendar`,
-    )
-      .then((r) => {
-        if (!r.ok) throw new Error("API rate limited");
-        return r.json();
-      })
-      .then((d) => {
-        const raw = d.submissionCalendar;
-        if (!raw) throw new Error("No data");
-        const parsed = {};
-        const obj = typeof raw === "string" ? JSON.parse(raw) : raw;
-
-        for (const [ts, count] of Object.entries(obj)) {
-          const date = new Date(Number(ts) * 1000).toISOString().slice(0, 10);
-          parsed[date] = count;
-        }
-
-        setLcCalendar(parsed);
-      })
-      .catch((err) => {
-        console.error("LeetCode fetch error:", err);
-        setLcError(true);
-      })
-      .finally(() => setLcLoading(false));
-
     /* GitHub */
     setGhLoading(true);
     setGhError(false);
@@ -311,57 +270,11 @@ const StatsSection = () => {
         </div>
 
         <div className="space-y-8">
-          {/* LeetCode */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.2 }}
-            viewport={{ once: true }}
-            className="glass-panel p-6 md:p-10"
-          >
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-orange-500/10 flex items-center justify-center">
-                <div className="w-5 h-5 rounded-sm bg-orange-400 shadow-[0_0_15px_rgba(251,146,60,0.4)]"></div>
-              </div>
-              <h3 className="text-xl font-bold text-slate-900 dark:text-white tracking-tight">
-                LeetCode{" "}
-                <span className="text-slate-400 dark:text-slate-500 font-medium text-sm ml-2">
-                  @{LEETCODE_USERNAME}
-                </span>
-              </h3>
-            </div>
-
-            <div className="bg-white/50 dark:bg-slate-950/50 rounded-2xl p-4 md:p-6 border border-slate-100 dark:border-slate-800 min-h-[150px] flex items-center justify-center">
-              {lcLoading ? (
-                <div className="text-slate-400 text-xs animate-pulse">
-                  Syncing LeetCode data...
-                </div>
-              ) : lcError ? (
-                <div className="text-slate-500 text-xs italic">
-                  LeetCode API temporarily rate-limited. Please view directly on{" "}
-                  <a
-                    href={`https://leetcode.com/${LEETCODE_USERNAME}`}
-                    target="_blank"
-                    className="text-orange-400 underline"
-                  >
-                    LeetCode profile
-                  </a>
-                  .
-                </div>
-              ) : (
-                <ContributionHeatmap
-                  calendarMap={lcCalendar}
-                  colors={LC_COLORS}
-                />
-              )}
-            </div>
-          </motion.div>
-
           {/* GitHub */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.3 }}
+            transition={{ duration: 0.4, delay: 0.2 }}
             viewport={{ once: true }}
             className="glass-panel p-6 md:p-10"
           >

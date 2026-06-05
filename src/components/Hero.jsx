@@ -44,10 +44,10 @@ const Hero = () => {
             >
               <span className="inline-flex items-center py-1.5 px-4 rounded-full bg-indigo-500/10 text-indigo-300 text-sm font-semibold tracking-wide mb-6 border border-indigo-500/20 backdrop-blur-sm">
                 <span className="relative flex h-2 w-2 mr-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-400"></span>
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-400"></span>
                 </span>
-                Available for freelance work
+                Trusted by 10+ Satisfied Clients
               </span>
             </motion.div>
 
@@ -69,7 +69,7 @@ const Hero = () => {
               transition={{ duration: 0.4, delay: 0.2 }}
               className="text-2xl sm:text-3xl md:text-3xl lg:text-4xl font-semibold text-slate-300 mb-6"
             >
-              Freelance Full Stack Developer
+              Software Engineer
             </motion.h2>
 
             <motion.p
@@ -78,9 +78,7 @@ const Hero = () => {
               transition={{ duration: 0.4, delay: 0.3 }}
               className="text-lg md:text-xl text-slate-400 leading-relaxed mb-10 max-w-xl"
             >
-              Helping businesses build powerful digital experiences. I turn ideas
-              into production-ready products for startups and small
-              businesses.
+              Delivering high-performance, scalable web applications. I partner with businesses to transform complex ideas into beautifully engineered, production-ready solutions that drive growth.
             </motion.p>
 
             <motion.div
