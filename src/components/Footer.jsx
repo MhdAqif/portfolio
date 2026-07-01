@@ -15,22 +15,17 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: <Github size={20} />,
-      url: "https://github.com/Azarcodex",
+      url: "https://github.com/MhdAqif",
       label: "GitHub",
     },
     {
       icon: <Linkedin size={20} />,
-      url: "https://linkedin.com/in/mohammed-azarin-v-p-0571bb239",
+      url: "https://linkedin.com/in/mohmd-aqif",
       label: "LinkedIn",
     },
     {
-      icon: <Code2 size={20} />,
-      url: "https://leetcode.com/u/vpazar2799/",
-      label: "LeetCode",
-    },
-    {
       icon: <Mail size={20} />,
-      url: "mailto:vpazar2799@gmail.com",
+      url: "mailto:mohammedaqif321@gmail.com",
       label: "Email",
     },
   ];
@@ -58,7 +53,7 @@ const Footer = () => {
                             </div> */}
               <div>
                 <h3 className="text-2xl font-black text-slate-900 dark:text-white tracking-tighter uppercase italic">
-                  Azarin.
+                  Aqif.
                 </h3>
                 <p className="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-[0.2em]">
                   Build the future.
@@ -126,7 +121,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-slate-200 dark:border-slate-800/50 pt-8 flex flex-col md:flex-row justify-center items-center gap-6 text-sm text-slate-500 dark:text-slate-500 font-medium">
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
-            <span>© {currentYear} Mohammed Azarin</span>
+            <span>© {currentYear} Mohammed Aqif</span>
             <div className="hidden md:block w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-700" />
             <span className="flex items-center gap-1.5 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
               Engineered with{" "}

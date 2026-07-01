@@ -64,10 +64,10 @@ const Header = () => {
   ];
 
   const socialLinks = [
-    { icon: <Github size={18} />, url: "https://github.com/Azarcodex" },
+    { icon: <Github size={18} />, url: "https://github.com/MhdAqif" },
     {
       icon: <Linkedin size={18} />,
-      url: "https://linkedin.com/in/mohammed-azarin-v-p-0571bb239",
+      url: "https://linkedin.com/in/mohmd-aqif",
     },
   ];
 

@@ -6,78 +6,58 @@ import {
 } from "framer-motion";
 import { ArrowRight, Sparkle } from "lucide-react";
 
-import gymAppImg from "../assets/gym-app.png";
-import gymShopImg from "../assets/gym-shop.png";
-import restaurantImg from "../assets/restaurant.png";
-import clinicImg from "../assets/clinic.png";
-import eventImg from "../assets/event.jpg";
-import travelImg from "../assets/travel.jpg";
-import clinic22Img from "../assets/clinic22.jpg";
+import solevaultImg from "../assets/solevault_project.png";
+import awsImg from "../assets/aws_cloud_infra.png";
+import dockerImg from "../assets/docker_cicd_pipeline.png";
+import linuxImg from "../assets/linux_admin_lab.png";
+import networkingImg from "../assets/networking_home_lab.png";
 
 const projects = [
   {
     id: 1,
-    title: "FYM – Fitness & Gym App",
-    description:
-      "A premium fitness tracking ecosystem with real-time stats and personalized training plans.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-    live: "https://corefitness-one.vercel.app",
-    image: gymAppImg,
+    title: "SoleVault",
+    subtitle: "E-commerce Website",
+    description: "A full-featured Django e-commerce platform with user authentication, product catalog, cart, checkout, coupon codes, and order management. Deployed on secure cloud instances with custom security groups and DNS routing.",
+    tags: ["Python", "Django", "PostgreSQL", "Cloud Infra", "Linux OS", "DNS Routing"],
+    live: "http://solevault.duckdns.org",
+    image: solevaultImg,
   },
   {
     id: 2,
-    title: "Gym E-Commerce",
-    description:
-      "High-performance storefront for premium gym equipment and supplements with seamless checkout.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-    live: "https://badger-sigma.vercel.app/",
-    image: gymShopImg,
+    title: "Cloud Web Server",
+    subtitle: "Cloud Infrastructure",
+    description: "Launched secure Ubuntu cloud instances within custom VPC subnets, configuring SSH key authentication, network firewalls, and securing traffic with SSL/TLS certificates.",
+    tags: ["Cloud VM", "VPC Subnets", "Ubuntu Linux", "Network Security", "SSL/TLS", "Firewalls"],
+    live: "#",
+    image: awsImg,
   },
   {
     id: 3,
-    title: "Mr. Crispy – Restaurant",
-    description:
-      "A sophisticated culinary platform with dynamic menu management and brand storytelling.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-    live: "https://mrcrispy.vercel.app/",
-    image: restaurantImg,
+    title: "Docker & CI/CD Pipeline",
+    subtitle: "DevOps Automation",
+    description: "Containerized Django applications using Docker Compose (application, database, proxy) and built automated build and deploy pipelines using GitHub Actions.",
+    tags: ["Docker", "Docker Compose", "GitHub Actions", "CI/CD"],
+    live: "#",
+    image: dockerImg,
   },
   {
     id: 4,
-    title: "Adam Clinic – Booking",
-    description:
-      "High-reliability medical appointment system with intuitive scheduling and patient flow.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Postgres"],
-    live: "https://adam-clinic.vercel.app/",
-    image: clinicImg,
+    title: "Linux Admin Lab",
+    subtitle: "Systems & Scripting",
+    description: "Managed users, groups, file permissions, automated backups, log rotation, and health checks via custom Bash scripts, and service monitoring with Systemd.",
+    tags: ["Ubuntu", "Bash Scripting", "Systemd", "Cron jobs", "Security"],
+    live: "#",
+    image: linuxImg,
   },
   {
-  id: 5,
-  title: "Green Hopper Events",
-  description:
-    "A modern event management platform designed for corporate events, celebrations, and brand experiences with inquiry management and seamless client engagement.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "SEO"],
-  live: "https://www.greenhopperevents.in/",
-  image: eventImg,
-},
-{
-  id: 6,
-  title: "Fly Amani Travels",
-  description:
-    "A professional travel agency website featuring tour packages, destination showcases, booking inquiries, and lead generation.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "Responsive Design"],
-  live: "https://www.flyamanitravels.in/",
-  image: travelImg,
-},
-{
-  id: 7,
-  title: "Zari Dental Clinic",
-  description:
-    "A complete dental clinic platform with appointment booking, patient management, service showcases, and admin dashboard capabilities.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "Admin Panel"],
-  live: "https://www.zaridentalclinic.com/",
-  image: clinic22Img,
-}
+    id: 5,
+    title: "Networking Home Lab",
+    subtitle: "Network Architecture",
+    description: "Designed corporate network models in Cisco Packet Tracer, configuring VLAN divisions, inter-VLAN routing, static routes, DHCP, DHCP Relay, DNS, and ACLs.",
+    tags: ["Cisco Packet Tracer", "VLANs", "DHCP", "DNS", "ACLs", "Routing"],
+    live: "#",
+    image: networkingImg,
+  }
 ];
 
 // Use 3 copies: render middle copy, wrap to it from either side
@@ -127,27 +107,7 @@ const ProjectCard = ({ project }) => {
               </span>
             ))}
           </div>
-
-          {/* Action Button */}
-          <div className="mt-auto pt-6 border-t border-white/5 group-hover:border-indigo-500/20 transition-all duration-500">
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-4 text-[11px] font-black uppercase tracking-[0.3em] text-white group/btn"
-            >
-              <span className="relative">
-                Experience Demo
-                <span className="absolute -bottom-1.5 left-0 w-0 h-[2px] bg-indigo-500 transition-all duration-500 group-hover/btn:w-full shadow-[0_0_10px_rgba(99,102,241,0.5)]"></span>
-              </span>
-              <div className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center group-hover/btn:bg-indigo-600 group-hover/btn:border-indigo-600 group-hover/btn:shadow-[0_0_20px_rgba(79,70,229,0.4)] transition-all duration-500">
-                <ArrowRight
-                  size={16}
-                  className="group-hover/btn:translate-x-1 transition-transform"
-                />
-              </div>
-            </a>
-          </div>
+          
         </div>
       </div>
     </div>
@@ -242,23 +202,7 @@ const MobileCarousel = ({ projects }) => {
                       </span>
                     ))}
                   </div>
-
-                  {/* Action Button */}
-                  <div className="mt-auto pt-6 border-t border-white/10">
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center justify-between w-full bg-indigo-600/10 hover:bg-indigo-600/20 border border-indigo-500/30 rounded-2xl p-4 transition-colors active:scale-[0.98]"
-                    >
-                      <span className="text-[13px] sm:text-[14px] font-black uppercase tracking-[0.2em] text-white">
-                        View Project
-                      </span>
-                      <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-500/30">
-                        <ArrowRight size={18} className="text-white" />
-                      </div>
-                    </a>
-                  </div>
+                  
                 </div>
 
               </div>

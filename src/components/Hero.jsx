@@ -1,7 +1,7 @@
 import React, { useState, useEffect, lazy, Suspense } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Github, Linkedin } from "lucide-react";
-import profileImg from "../assets/profile.jpeg";
+import profileImg from "../assets/profile.png";
 
 // Lazy-load the constellation canvas so the heavy Three.js bundle
 // doesn't block the initial HTML paint or Lighthouse TTI score.
@@ -17,7 +17,7 @@ const Hero = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  const name = "Mohammed Azarin";
+  const name = "Mohammed Aqif";
 
   return (
     <section
@@ -47,7 +47,7 @@ const Hero = () => {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-400"></span>
                 </span>
-                Trusted by 10+ Satisfied Clients
+                Open to Opportunities
               </span>
             </motion.div>
 
@@ -69,7 +69,7 @@ const Hero = () => {
               transition={{ duration: 0.4, delay: 0.2 }}
               className="text-2xl sm:text-3xl md:text-3xl lg:text-4xl font-semibold text-slate-300 mb-6"
             >
-              Software Engineer
+              Systems & Network Engineer
             </motion.h2>
 
             <motion.p
@@ -78,7 +78,7 @@ const Hero = () => {
               transition={{ duration: 0.4, delay: 0.3 }}
               className="text-lg md:text-xl text-slate-400 leading-relaxed mb-10 max-w-xl"
             >
-              Delivering high-performance, scalable web applications. I partner with businesses to transform complex ideas into beautifully engineered, production-ready solutions that drive growth.
+              Specializing in secure cloud infrastructure, scalable network engineering, containerized deployments, Linux systems administration, and cybersecurity.
             </motion.p>
 
             <motion.div
@@ -97,7 +97,7 @@ const Hero = () => {
 
               <div className="flex gap-4 justify-center sm:justify-start">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/MhdAqif"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center justify-center p-4 text-slate-300 transition-all bg-white/5 border border-white/10 rounded-lg hover:bg-white/10 active:scale-95 hover:text-indigo-400 group backdrop-blur-sm"
@@ -105,7 +105,7 @@ const Hero = () => {
                   <Github className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://linkedin.com/in/mohmd-aqif"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center justify-center p-4 text-slate-300 transition-all bg-white/5 border border-white/10 rounded-lg hover:bg-white/10 active:scale-95 hover:text-indigo-400 group backdrop-blur-sm"
@@ -132,7 +132,7 @@ const Hero = () => {
               <div className="absolute inset-0 rounded-4xl overflow-hidden border-2 border-white/10 shadow-2xl shadow-indigo-500/10 z-10 transition-transform duration-500 hover:scale-[1.02]">
                 <img
                   src={profileImg}
-                  alt="Mohammed Azarin"
+                  alt="Mohammed Aqif"
                   className="w-full h-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-[#0a0a12]/40 to-transparent pointer-events-none"></div>

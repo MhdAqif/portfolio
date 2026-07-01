@@ -6,7 +6,7 @@ const words = [
     "Optimizing performance...",
     "Scaling innovation...",
     "Building experiences...",
-    "Azarcodex.init()"
+    "MhdAqif.init()"
 ];
 
 const Preloader = ({ onComplete }) => {

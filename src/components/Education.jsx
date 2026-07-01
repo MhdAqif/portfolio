@@ -13,37 +13,36 @@ const educationData = [
   {
     id: 1,
     year: "2025 - Present",
-    title: "Software Engineer",
+    title: "Systems & Infrastructure Trainee",
     institution: "Brototype",
     description:
-      "Accelerated industrial residency focusing on full-stack architecture, MERN ecosystem, and distributed systems. Engineering production-grade initiatives with high availability.",
+      "Configured and deployed web platforms on secure cloud infrastructure. Implemented Docker containerization, GitHub Actions CI/CD automated pipelines, and managed Linux systems administration with shell scripting and user/group security policies.",
     icon: <BookOpen className="w-6 h-6" />,
     color: "from-indigo-600 to-violet-600",
-    tags: ["System Design", "Algorithms", "Full Stack"],
+    tags: ["Cloud Infra", "Linux Admin", "Docker & CI/CD", "Network Config"],
   },
   {
     id: 2,
     year: "2022 - 2025",
-    title: "BSc Computer Science",
-    institution: "NAM College",
-    grade: "A Grade Excellence",
+    title: "BSc in Computer Science",
+    institution: "University of Calicut",
     description:
-      "In-depth study of computation theory, database management, and operating systems. Achieved academic distinction through rigorous analytical projects.",
+      "Completed academic coursework in Computer Networks, Operating Systems, Linux Administration, Software Engineering, and Database Management Systems.",
     icon: <GraduationCap className="w-6 h-6" />,
     color: "from-teal-500 to-emerald-600",
-    tags: ["Core CS", "Database Systems", "Software Eng"],
+    tags: ["Networking", "Linux Admin", "Data Structures", "DBMS"],
   },
   {
     id: 3,
     year: "2020 - 2022",
     title: "Higher Secondary Education",
-    institution: "GVHSS Kadirur",
-    grade: "1151 / 1200 (96%)",
+    institution: "SHMGHSS Edavanna",
+    grade: "1115 / 1200 (92.9%)",
     description:
-      "Advanced mathematics and computer science track. Graduated as school topper with an exceptional academic record in STEM subjects.",
+      "Advanced computer science and mathematics track with an exceptional academic record in STEM subjects.",
     icon: <Award className="w-6 h-6" />,
     color: "from-rose-500 to-orange-500",
-    tags: ["Mathematics", "School Topper"],
+    tags: ["Computer Science"],
   },
 ];
 

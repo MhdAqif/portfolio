@@ -37,23 +37,12 @@ const Contact = () => {
     e.preventDefault();
     setStatus("loading");
 
-    try {
-      const response = await fetch("https://formspree.io/f/xjgwwbaj", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-
-      if (response.ok) {
-        setStatus("success");
-        setFormData({ name: "", email: "", subject: "", message: "" });
-        setTimeout(() => setStatus("idle"), 5000);
-      } else {
-        setStatus("error");
-      }
-    } catch (error) {
-      setStatus("error");
-    }
+    // Simulate network latency for demo mode
+    setTimeout(() => {
+      setStatus("success");
+      setFormData({ name: "", email: "", subject: "", message: "" });
+      setTimeout(() => setStatus("idle"), 5000);
+    }, 1200);
   };
 
   return (
@@ -83,8 +72,7 @@ const Contact = () => {
 
             <p className="text-slate-500 dark:text-slate-400 text-base md:text-lg mb-0 font-medium max-w-xl mx-auto lg:mx-0">
               Ready to transform your vision into a production-ready reality?
-              Available for freelance work—let's discuss how we can build your
-              next digital product.
+              Let's discuss how we can collaborate and build something amazing together.
             </p>
           </motion.div>
 
@@ -175,10 +163,10 @@ const Contact = () => {
                   >
                     <CheckCircle2 size={48} className="text-emerald-500 mb-4" />
                     <h3 className="text-xl font-black text-slate-900 dark:text-white mb-2 uppercase tracking-tighter">
-                      Transmission Successful
+                      Submission Simulated
                     </h3>
                     <p className="text-sm text-slate-500 font-medium">
-                      Your request has been safely logged.
+                      Demo Mode: Message simulated successfully (emails are disabled in demo mode).
                     </p>
                     <button
                       onClick={() => setStatus("idle")}
